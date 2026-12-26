@@ -1,5 +1,5 @@
 
-# VGA380-XPDM-EFI - Standard VGA for XP, Vista and 7 on UEFI PCs
+# VGA380 - Standard VGA for XP, Vista and 7 on UEFI PCs
 VGA380 gives Windows XP x64, Vista x64 and 7 x64 a working Standard VGA picture on PCs whose GPU reports PCI class 0380 ("other display controller") instead of 0300 (VGA). That includes Intel GPUs with legacy VGA turned off, such as Gemini Lake / UHD 600. On these PCs the Standard VGA driver never starts on the GPU, so Setup and Windows run with a black screen. VGAFix-XP7-efi patches the Standard VGA driver of the Windows you point it at and binds it to the GPU. It works on the XPDM display layer these Windows versions share (videoprt miniport + framebuf display driver).
 
 It works together with [UltraWinEFI Loader](https://github.com/powerblastx/UltraWinEFI-Loader), which gives UEFI-only PCs the video BIOS (INT 10h / VESA) the Standard VGA driver draws through.
