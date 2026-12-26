@@ -1,3 +1,4 @@
+<img width="356" height="130" alt="image" src="https://github.com/user-attachments/assets/e4084a95-3e29-4ef8-a7ec-04d032b9dd3f" />
 
 # VGA380 - Standard VGA for XP, Vista and 7 on UEFI PCs
 VGA380 gives Windows XP x64, Vista x64 and 7 x64 a working Standard VGA picture on PCs whose GPU reports PCI class 0380 ("other display controller") instead of 0300 (VGA). That includes Intel GPUs with legacy VGA turned off, such as Gemini Lake / UHD 600. On these PCs the Standard VGA driver never starts on the GPU, so Setup and Windows run with a black screen. VGAFix-XP7-efi patches the Standard VGA driver of the Windows you point it at and binds it to the GPU. It works on the XPDM display layer these Windows versions share (videoprt miniport + framebuf display driver).
@@ -84,3 +85,5 @@ The source of `vgapatch.exe` and the maintainer tools are in the separate source
 Developed with the help of Claude AI. Not guaranteed to work on all hardware.
 
 Thanks! - PBX Software - [www.powerblastx.com/software](https://www.powerblastx.com/software)
+
+<img width="320" height="136" alt="PBX Software Logo" src="https://github.com/user-attachments/assets/0e64d650-b796-4fd3-ab00-adeaebc299c2" />
